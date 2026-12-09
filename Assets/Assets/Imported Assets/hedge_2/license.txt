@@ -1,0 +1,11 @@
+Model Information:
+* title:	hedge 2
+* source:	https://sketchfab.com/3d-models/hedge-2-774b4f79d68f473f8e2b87bc33b1dee8
+* author:	Pasha (https://sketchfab.com/homxis-mydqyp-juNke1)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "hedge 2" (https://sketchfab.com/3d-models/hedge-2-774b4f79d68f473f8e2b87bc33b1dee8) by Pasha (https://sketchfab.com/homxis-mydqyp-juNke1) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
